@@ -30,9 +30,11 @@ Throughout this guide:
 
 | Action | Windows/Linux | macOS |
 |--------|---------------|-------|
-| **Insert link** | `Ctrl+K` | `Cmd+K` |
-| Edit link | `Ctrl+K` | `Cmd+K` |
-| Open link | Click link | Click link |
+| **Insert link** | `Ctrl+K`, then `Ctrl+L` | `Cmd+K`, then `Cmd+L` |
+| Edit link | `Ctrl+K`, then `Ctrl+L` | `Cmd+K`, then `Cmd+L` |
+| Open link | `Ctrl`+click the link | `Cmd`+click the link |
+
+A plain click on a link only places the cursor, so you can edit the link text without opening it.
 
 ---
 
@@ -194,7 +196,7 @@ These actions are available via toolbar buttons:
 |--------|----------|-------------|
 | Bold | `Ctrl/Cmd+B` | Toolbar `B` button |
 | Italic | `Ctrl/Cmd+I` | Toolbar `I` button |
-| Link | `Ctrl/Cmd+K` | Toolbar link button |
+| Link | `Ctrl/Cmd+K`, then `Ctrl/Cmd+L` | Toolbar link button |
 | Source view | - | Toolbar `</>` button |
 | Strikethrough | - | Toolbar `S` button |
 | Inline code | - | Toolbar `` ` `` button |
@@ -217,7 +219,7 @@ Master these for maximum productivity:
 
 1. **`Ctrl/Cmd+B`** - Bold text (use constantly)
 2. **`Ctrl/Cmd+I`** - Italic text (use constantly)
-3. **`Ctrl/Cmd+K`** - Insert links quickly
+3. **`Ctrl/Cmd+K`, then `Ctrl/Cmd+L`** - Insert links quickly
 4. **`Tab`** - Indent lists and navigate tables
 5. **`Ctrl/Cmd+S`** - Save frequently
 6. **`Ctrl/Cmd+Shift+P`** - Access all commands

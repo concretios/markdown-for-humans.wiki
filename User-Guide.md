@@ -172,6 +172,10 @@ Shows real-time writing statistics:
 3. Modify the URL
 4. Click OK
 
+**Opening a link:**
+- `Ctrl`+click (Windows/Linux) or `Cmd`+click (macOS) the linked text
+- A plain click only places the cursor, so you can edit the link text
+
 **Removing a link:**
 1. Click the linked text
 2. Click the link button
@@ -518,7 +522,7 @@ $$
 **Use keyboard shortcuts:**
 - `Ctrl+B` / `Cmd+B` for bold
 - `Ctrl+I` / `Cmd+I` for italic
-- `Ctrl+K` / `Cmd+K` for link
+- `Ctrl+K` then `Ctrl+L` / `Cmd+K` then `Cmd+L` for link
 - `Tab` in lists to indent
 - `Shift+Tab` in lists to outdent
 

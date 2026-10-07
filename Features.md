@@ -277,6 +277,7 @@ $$
 ### Links
 
 - **Insert link** - Select text → Click link button → Enter URL
+- **Open link** - `Ctrl`+click (Windows/Linux) or `Cmd`+click (macOS); a plain click only places the cursor
 - **Auto-linking** - Paste URL and it becomes clickable
 
 ---
@@ -302,7 +303,7 @@ $$
 All standard markdown shortcuts work, plus:
 - `Ctrl+B` / `Cmd+B` - Bold
 - `Ctrl+I` / `Cmd+I` - Italic
-- `Ctrl+K` / `Cmd+K` - Insert link
+- `Ctrl+K` then `Ctrl+L` / `Cmd+K` then `Cmd+L` - Insert link
 - `Tab` - Indent list item / Move to next table cell
 - `Shift+Tab` - Outdent list item / Move to previous table cell
 
