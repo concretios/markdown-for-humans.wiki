@@ -1,4 +1,4 @@
-### Markdown for Humans
+### Markdown Editor for Humans
 
 **[🏠 Home](Home)**
 

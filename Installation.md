@@ -1,6 +1,6 @@
 # Installation Guide
 
-This guide covers installing Markdown for Humans across different IDEs and platforms.
+This guide covers installing Markdown Editor for Humans across different IDEs and platforms.
 
 ---
 
@@ -16,7 +16,7 @@ Choose your IDE below for installation instructions:
 
 **Option 2: Within VS Code**
 1. Open Extensions (`Ctrl+Shift+X` / `Cmd+Shift+X`)
-2. Search for "Markdown for Humans" or use the extension ID: `concretio.markdown-for-humans`
+2. Search for "Markdown Editor for Humans" or use the extension ID: `concretio.markdown-for-humans`
 3. Click Install
 
 **Option 3: Command Line**
@@ -30,7 +30,7 @@ code --install-extension concretio.markdown-for-humans
 
 **Via Open VSX Registry:**
 1. Open Extensions panel
-2. Search for "Markdown for Humans" or use the extension ID: `concretio.markdown-for-humans`
+2. Search for "Markdown Editor for Humans" or use the extension ID: `concretio.markdown-for-humans`
 3. Install (automatically pulls from [Open VSX Registry](https://open-vsx.org/extension/concretio/markdown-for-humans))
 
 **Direct Link:** [Open VSX Registry](https://open-vsx.org/extension/concretio/markdown-for-humans)
@@ -50,18 +50,18 @@ code --install-extension concretio.markdown-for-humans
 ### First Time Setup
 
 1. **Open a markdown file**: Open any `.md` file in your workspace
-2. **Launch the editor**: Right-click the file → **"Open with Markdown for Humans"**
+2. **Launch the editor**: Right-click the file → **"Open with Markdown Editor for Humans"**
 3. **Start writing!** The WYSIWYG editor will open
 
 ### Setting as Default Editor
 
-To always open `.md` files with Markdown for Humans:
+To always open `.md` files with Markdown Editor for Humans:
 
 1. Right-click any `.md` file
 2. Select **"Open With..."**
-3. Choose **"Markdown for Humans"**
+3. Choose **"Markdown Editor for Humans"**
 4. Check **"Configure default editor for '*.md'..."**
-5. Select **"Markdown for Humans"** from the dropdown
+5. Select **"Markdown Editor for Humans"** from the dropdown
 
 Now all markdown files will open with WYSIWYG editing by default.
 
@@ -120,16 +120,16 @@ The persistent toolbar at the top provides quick access to:
 
 **Solution**:
 1. Reload VS Code: Press `Ctrl+Shift+P` (or `Cmd+Shift+P` on Mac) → "Developer: Reload Window"
-2. Verify installation: Open Extensions panel → Search "Markdown for Humans" → Should show "Installed"
+2. Verify installation: Open Extensions panel → Search "Markdown Editor for Humans" → Should show "Installed"
 3. If still not working, try uninstalling and reinstalling
 
-### Can't Find "Open with Markdown for Humans"
+### Can't Find "Open with Markdown Editor for Humans"
 
 **Problem**: Right-click menu doesn't show the option
 
 **Solution**:
 1. Use Command Palette: `Ctrl+Shift+P` / `Cmd+Shift+P`
-2. Type: "Markdown for Humans: Open File"
+2. Type: "Open with Markdown Editor for Humans"
 3. Select the command
 4. If this works, restart VS Code to fix the right-click menu
 
@@ -156,14 +156,14 @@ VS Code automatically updates extensions by default. When a new version is avail
 ### Manual Update
 
 1. Open Extensions panel
-2. Search "Markdown for Humans"
+2. Search "Markdown Editor for Humans"
 3. If update available, click "Update" button
 4. Reload window when prompted
 
 ### Check Current Version
 
 1. Open Extensions panel
-2. Find "Markdown for Humans"
+2. Find "Markdown Editor for Humans"
 3. Version number shown below the extension name
 
 ---
@@ -173,7 +173,7 @@ VS Code automatically updates extensions by default. When a new version is avail
 ### Via VS Code UI
 
 1. Open Extensions panel (`Ctrl+Shift+X` / `Cmd+Shift+X`)
-2. Find "Markdown for Humans"
+2. Find "Markdown Editor for Humans"
 3. Click the gear icon ⚙️
 4. Select "Uninstall"
 5. Reload window when prompted
@@ -189,7 +189,7 @@ code --uninstall-extension concretio.markdown-for-humans
 ## Next Steps
 
 - **[User Guide](User-Guide)** - Learn how to use all features
-- **[Features](Features)** - See what Markdown for Humans can do
+- **[Features](Features)** - See what Markdown Editor for Humans can do
 - **[Keyboard Shortcuts](Keyboard-Shortcuts)** - Speed up your workflow
 - **[Troubleshooting](Troubleshooting)** - Common issues and solutions
 

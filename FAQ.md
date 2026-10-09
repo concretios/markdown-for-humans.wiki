@@ -1,14 +1,14 @@
 # Frequently Asked Questions (FAQ)
 
-Common questions about Markdown for Humans.
+Common questions about Markdown Editor for Humans.
 
 ---
 
 ## General Questions
 
-### What is Markdown for Humans?
+### What is Markdown Editor for Humans?
 
-Markdown for Humans is a VS Code extension that provides true WYSIWYG (What You See Is What You Get) editing for markdown files. Unlike traditional markdown editors that show you raw syntax or split-pane previews, Markdown for Humans lets you see your formatted output as you type, just like a word processor.
+Markdown Editor for Humans is a VS Code extension that provides true WYSIWYG (What You See Is What You Get) editing for markdown files. Unlike traditional markdown editors that show you raw syntax or split-pane previews, Markdown Editor for Humans lets you see your formatted output as you type, just like a word processor.
 
 ---
 
@@ -39,11 +39,11 @@ We believe the best tools should be accessible to everyone. The extension is ope
 
 **No, but you may want to disable them.**
 
-Markdown for Humans can coexist with other extensions, but some may conflict:
+Markdown Editor for Humans can coexist with other extensions, but some may conflict:
 - "Markdown Preview Enhanced"
 - "Markdown All in One"
 
-**Recommendation:** Disable conflicting extensions when using Markdown for Humans.
+**Recommendation:** Disable conflicting extensions when using Markdown Editor for Humans.
 
 ---
 
@@ -61,7 +61,7 @@ You can switch anytime without losing changes.
 
 ### Does it support tables?
 
-**Yes!** Markdown for Humans has advanced table editing:
+**Yes!** Markdown Editor for Humans has advanced table editing:
 - ✅ Drag column borders to resize
 - ✅ Right-click context menu for row/column operations
 - ✅ Toolbar controls for adding/removing rows and columns
@@ -137,21 +137,21 @@ You can switch anytime without losing changes.
 
 ## Usage Questions
 
-### How do I open a file with Markdown for Humans?
+### How do I open a file with Markdown Editor for Humans?
 
 **Three methods:**
 
 1. **Right-click menu (easiest):**
    - Right-click `.md` file
-   - Select "Open with Markdown for Humans"
+   - Select "Open with Markdown Editor for Humans"
 
 2. **Command Palette:**
    - Press `Ctrl+Shift+P` / `Cmd+Shift+P`
-   - Type "Markdown for Humans: Open File"
+   - Type "Open with Markdown Editor for Humans"
 
 3. **Set as default:**
    - Right-click `.md` file → "Open With..."
-   - Choose "Markdown for Humans"
+   - Choose "Markdown Editor for Humans"
    - Check "Configure default editor for '*.md'..."
 
 [Detailed instructions →](Installation#after-installation)
@@ -272,7 +272,7 @@ Images over 10MB take longer to process.
    - "Developer: Reload Window"
 
 2. **Verify installation:**
-   - Extensions panel → Search "Markdown for Humans"
+   - Extensions panel → Search "Markdown Editor for Humans"
    - Should show "Installed"
 
 3. **Reinstall if needed**
@@ -348,7 +348,7 @@ This is a **known issue specific to Cursor IDE**. Drag-drop works in VS Code and
 **Yes!** Use VS Code's keyboard shortcut settings:
 
 1. File → Preferences → Keyboard Shortcuts
-2. Search for "Markdown for Humans"
+2. Search for "Markdown Editor for Humans"
 3. Click pencil icon to customize
 4. Enter your preferred shortcut
 
@@ -358,7 +358,7 @@ This is a **known issue specific to Cursor IDE**. Drag-drop works in VS Code and
 
 ### Can I use this for documentation?
 
-**Absolutely!** Markdown for Humans is perfect for:
+**Absolutely!** Markdown Editor for Humans is perfect for:
 - Project documentation
 - README files
 - Technical writing
@@ -396,12 +396,12 @@ This is a **known issue specific to Cursor IDE**. Drag-drop works in VS Code and
 
 ### Is there a mobile app?
 
-**No.** Markdown for Humans is a VS Code extension and requires VS Code or a compatible IDE.
+**No.** Markdown Editor for Humans is a VS Code extension and requires VS Code or a compatible IDE.
 
 **Alternatives for mobile:**
 - Edit files in standard markdown editors on mobile
 - Changes sync via Git/cloud storage
-- Open in Markdown for Humans on desktop for WYSIWYG editing
+- Open in Markdown Editor for Humans on desktop for WYSIWYG editing
 
 ---
 
@@ -420,7 +420,7 @@ This is a **known issue specific to Cursor IDE**. Drag-drop works in VS Code and
 
 ### What's the difference between this and other markdown editors?
 
-| Feature | Markdown for Humans | Traditional Editors |
+| Feature | Markdown Editor for Humans | Traditional Editors |
 |---------|---------------------|---------------------|
 | **Preview** | Built-in WYSIWYG | Split-pane preview |
 | **Tables** | Visual drag-to-resize | Manual syntax editing |

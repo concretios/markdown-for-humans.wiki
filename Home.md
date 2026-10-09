@@ -1,4 +1,4 @@
-# Welcome to Markdown for Humans
+# Welcome to Markdown Editor for Humans
 
 **Seamless WYSIWYG markdown editing for VS Code** — Write markdown the way humans think.
 
@@ -20,11 +20,11 @@
 
 ---
 
-## ✨ Why Markdown for Humans?
+## ✨ Why Markdown Editor for Humans?
 
 ### Writer-First, Human-First
 
-Markdown for Humans is built on a simple belief: **writing should feel natural, not technical**. You shouldn't need to memorize syntax, dig through command palettes, or fight with your tools. You should just write.
+Markdown Editor for Humans is built on a simple belief: **writing should feel natural, not technical**. You shouldn't need to memorize syntax, dig through command palettes, or fight with your tools. You should just write.
 
 We bring true WYSIWYG editing directly into VS Code with a **human-first design philosophy**:
 
@@ -42,7 +42,7 @@ We bring true WYSIWYG editing directly into VS Code with a **human-first design 
 ## 🚀 Quick Start
 
 1. **Install** the extension from [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=concretio.markdown-for-humans) or [Open VSX](https://open-vsx.org/extension/concretio/markdown-for-humans)
-2. **Open** any `.md` file → Right-click → **"Open with Markdown for Humans"**
+2. **Open** any `.md` file → Right-click → **"Open with Markdown Editor for Humans"**
 3. **Start writing!**
 
 **Toggle between WYSIWYG and source**: Click the `</>` Source button in the toolbar

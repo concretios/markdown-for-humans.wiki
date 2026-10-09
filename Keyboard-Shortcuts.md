@@ -1,6 +1,6 @@
 # Keyboard Shortcuts
 
-Complete keyboard shortcut reference for Markdown for Humans.
+Complete keyboard shortcut reference for Markdown Editor for Humans.
 
 ---
 
@@ -83,7 +83,7 @@ A plain click on a link only places the cursor, so you can edit the link text wi
 ### Command Palette Commands
 
 Open Command Palette and type:
-- `"Markdown for Humans: Open File"` - Open file with extension
+- `"Open with Markdown Editor for Humans"` - Open file with extension
 - `"Developer: Open Webview Developer Tools"` - Debug webview
 - `"Developer: Reload Window"` - Reload VS Code
 
@@ -178,7 +178,7 @@ You can customize any keyboard shortcuts in VS Code:
    - `Cmd+K Cmd+S` (macOS)
 
 2. **Search for command:**
-   - Type "Markdown for Humans"
+   - Type "Markdown Editor for Humans"
    - Find the command you want to customize
 
 3. **Edit shortcut:**
@@ -275,7 +275,7 @@ Master these for maximum productivity:
 
 ### Screen Reader Support
 
-Markdown for Humans works with VS Code's built-in screen reader support:
+Markdown Editor for Humans works with VS Code's built-in screen reader support:
 
 | Action | Windows/Linux | macOS |
 |--------|---------------|-------|

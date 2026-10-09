@@ -1,6 +1,6 @@
 # User Guide
 
-Complete walkthrough of Markdown for Humans features and workflows.
+Complete walkthrough of Markdown Editor for Humans features and workflows.
 
 ---
 
@@ -23,22 +23,22 @@ Complete walkthrough of Markdown for Humans features and workflows.
 
 ### Opening a Markdown File
 
-There are three ways to open a markdown file with Markdown for Humans:
+There are three ways to open a markdown file with Markdown Editor for Humans:
 
 **Method 1: Right-click menu (Recommended)**
 1. Right-click any `.md` file in the file explorer
-2. Select **"Open with Markdown for Humans"**
+2. Select **"Open with Markdown Editor for Humans"**
 
 **Method 2: Command Palette**
 1. Open a `.md` file
 2. Press `Ctrl+Shift+P` / `Cmd+Shift+P`
-3. Type "Markdown for Humans: Open File"
+3. Type "Open with Markdown Editor for Humans"
 4. Select the command
 
 **Method 3: Set as default editor**
 1. Right-click any `.md` file
 2. Select **"Open With..."**
-3. Choose **"Markdown for Humans"**
+3. Choose **"Markdown Editor for Humans"**
 4. Check **"Configure default editor for '*.md'..."**
 5. Now all `.md` files open with WYSIWYG by default
 

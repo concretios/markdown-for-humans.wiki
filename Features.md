@@ -1,6 +1,6 @@
 # Features
 
-Markdown for Humans includes everything you need for a modern writing experience.
+Markdown Editor for Humans includes everything you need for a modern writing experience.
 
 ---
 
@@ -313,7 +313,7 @@ All standard markdown shortcuts work, plus:
 
 ## What's Different from Other Editors?
 
-| Feature | Markdown for Humans | Traditional Editors |
+| Feature | Markdown Editor for Humans | Traditional Editors |
 |---------|---------------------|---------------------|
 | **Preview** | Built-in WYSIWYG | Split-pane preview |
 | **Tables** | Visual drag-to-resize | Manual syntax editing |

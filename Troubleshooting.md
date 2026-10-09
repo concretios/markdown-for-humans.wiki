@@ -1,6 +1,6 @@
 # Troubleshooting
 
-Common issues and solutions for Markdown for Humans.
+Common issues and solutions for Markdown Editor for Humans.
 
 ---
 
@@ -19,7 +19,7 @@ Common issues and solutions for Markdown for Humans.
 
 2. **Verify installation:**
    - Open Extensions panel (`Ctrl+Shift+X` / `Cmd+Shift+X`)
-   - Search for "Markdown for Humans"
+   - Search for "Markdown Editor for Humans"
    - Should show "Installed" status
 
 3. **Reinstall if needed:**
@@ -30,7 +30,7 @@ Common issues and solutions for Markdown for Humans.
 
 ---
 
-### Can't Find "Open with Markdown for Humans" Option
+### Can't Find "Open with Markdown Editor for Humans" Option
 
 **Problem:** Right-click menu doesn't show the option.
 
@@ -38,13 +38,13 @@ Common issues and solutions for Markdown for Humans.
 
 1. **Use Command Palette:**
    - Press `Ctrl+Shift+P` / `Cmd+Shift+P`
-   - Type "Markdown for Humans: Open File"
+   - Type "Open with Markdown Editor for Humans"
    - Select the command
 
 2. **Set as default editor:**
    - Right-click any `.md` file
    - Select "Open With..."
-   - Choose "Markdown for Humans"
+   - Choose "Markdown Editor for Humans"
    - Check "Configure default editor for '*.md'..."
 
 3. **If still not working:**
